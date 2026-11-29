@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "topic": "Årets kända kostnader – jul, semester, bilförsäkring, tandläkare och däckbyte = 24 000 kr/år; 24 000 / 12 = 2 000 kr/mån till ett eget sparkonto så att de inte blir överraskningar",
+  "category": "budget",
+  "theme": "green",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "title": "Julen kommer\ninte som en\növerraskning.",
+      "accent": "Ändå känns det så.",
+      "sub": "Så slipper du räkningschocken"
+    },
+    {
+      "type": "quiz",
+      "dur": 6.0,
+      "question": "Årets kända kostnader är 24 000 kr. Hur mycket ska du lägga undan per månad?",
+      "options": [
+        "1 000 kr",
+        "2 000 kr",
+        "4 000 kr"
+      ],
+      "answer": 1,
+      "reveal": "24 000 / 12 = 2 000 kr"
+    },
+    {
+      "type": "stat",
+      "dur": 5.6,
+      "kicker": "Räkneexempel per år",
+      "number": "24000",
+      "unit": "kr/år",
+      "rows": [
+        [
+          "Semesterresa",
+          "12 000 kr"
+        ],
+        [
+          "Jul",
+          "5 000 kr"
+        ],
+        [
+          "Bilförsäkring",
+          "4 800 kr"
+        ],
+        [
+          "Tandläkare",
+          "1 400 kr"
+        ],
+        [
+          "Däckbyte",
+          "800 kr"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "dur": 6.0,
+      "title": "Så gör du",
+      "items": [
+        "Lista allt som kommer varje år men inte varje månad",
+        "Dela summan med 12 – här 2 000 kr/mån",
+        "Automatisk överföring på lönedagen till ett eget konto",
+        "Bufferten får vara kvar för det oväntade"
+      ]
+    },
+    {
+      "type": "end",
+      "dur": 4.4,
+      "kicker": "Börja i december",
+      "big": "2 000 kr",
+      "rows": [
+        [
+          "Per månad",
+          "2 000 kr"
+        ],
+        [
+          "Bara julen",
+          "ca 420 kr/mån"
+        ],
+        [
+          "Per vecka",
+          "ca 460 kr"
+        ]
+      ],
+      "cta": "Lägg in posten i hushållsbudgeten på guldgrisen.se – länk i bio",
+      "note": "Räkneexempel med påhittade belopp. Byt mot dina egna kostnader."
+    }
+  ]
+}

@@ -358,5 +358,19 @@
     ],
     "theme": "ink",
     "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (antagen jämn avkastning, före skatt och avgifter)"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "budget",
+    "topic": "Årets kända kostnader – jul, semester, bilförsäkring, tandläkare och däckbyte = 24 000 kr/år; 24 000 / 12 = 2 000 kr/mån till ett eget sparkonto (bara julen ca 420 kr/mån)",
+    "scenes": [
+      "hook",
+      "quiz",
+      "stat",
+      "steps",
+      "end"
+    ],
+    "theme": "green",
+    "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (påhittade belopp, ingen ränta, skatt eller avkastning); posts/2026-11-30 fanns inte vid körningen"
   }
 ]
