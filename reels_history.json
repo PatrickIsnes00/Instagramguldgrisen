@@ -372,5 +372,19 @@
     ],
     "theme": "green",
     "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (påhittade belopp, ingen ränta, skatt eller avkastning); posts/2026-11-30 fanns inte vid körningen"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "beslut",
+    "topic": "Kostnad per användning – vinterkängor för 600 kr som håller 1 vinter mot 2 000 kr som håller 5 vintrar: 3 000 kr mot 2 000 kr på 5 år, 6 kr mot 4 kr per använd dag (100 dagar/vinter)",
+    "scenes": [
+      "hook",
+      "compare",
+      "quiz",
+      "steps",
+      "end"
+    ],
+    "theme": "gold",
+    "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (påhittade priser och hållbarhet, ingen ränta, skatt eller avkastning); posts/2026-12-01 fanns inte vid körningen"
   }
 ]

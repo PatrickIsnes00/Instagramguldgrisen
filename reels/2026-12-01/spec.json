@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "topic": "Kostnad per användning – vinterkängor för 600 kr som håller 1 vinter mot 2 000 kr som håller 5 vintrar: 3 000 kr mot 2 000 kr på 5 år, 6 kr mot 4 kr per använd dag (100 dagar/vinter)",
+  "category": "beslut",
+  "theme": "gold",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "title": "Billigast\npå lappen?",
+      "accent": "Inte alltid.",
+      "sub": "Räkna kostnad per användning"
+    },
+    {
+      "type": "compare",
+      "dur": 5.6,
+      "title": "Vinterkängor i 5 år",
+      "a": {
+        "label": "600 kr/par",
+        "value": "3 000 kr",
+        "sub": "håller 1 vinter – 5 par"
+      },
+      "b": {
+        "label": "2 000 kr/par",
+        "value": "2 000 kr",
+        "sub": "håller 5 vintrar – 1 par"
+      },
+      "verdict": "Det dyra paret blev 1 000 kr billigare"
+    },
+    {
+      "type": "quiz",
+      "dur": 6.1,
+      "question": "Du använder kängorna 100 dagar per vinter. Vad kostar det dyra paret per dag?",
+      "options": [
+        "20 kr",
+        "6 kr",
+        "4 kr"
+      ],
+      "answer": 2,
+      "reveal": "2 000 kr / 500 dagar = 4 kr per dag"
+    },
+    {
+      "type": "steps",
+      "dur": 6.0,
+      "title": "Så räknar du",
+      "items": [
+        "Dela priset med hur många gånger du använder saken",
+        "Dyrt lönar sig bara om det håller längre – och används",
+        "Köper du sällan? Då kan billigt vara rätt val"
+      ]
+    },
+    {
+      "type": "end",
+      "dur": 4.4,
+      "kicker": "Kostnad per dag",
+      "big": "4 kr mot 6 kr",
+      "rows": [
+        ["600 kr × 5 par", "3 000 kr"],
+        ["2 000 kr × 1 par", "2 000 kr"]
+      ],
+      "cta": "Planera köpen i hushållsbudgeten på guldgrisen.se – länk i bio",
+      "note": "Räkneexempel med påhittade priser och hållbarhet. Hur länge något håller varierar."
+    }
+  ]
+}
