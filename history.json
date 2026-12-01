@@ -125,5 +125,15 @@
     "theme": "cream",
     "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – råd från Polisen.se via TV4 och Konsumentverket (kortreklamation: kreditkort ger skydd enligt konsumentkreditlagen, betalkort enligt bankens villkor); räkneexempel 2 000 kr minus 80 % = 400 kr",
     "metricool_items": 2
+  },
+  {
+    "date": "2026-12-02",
+    "category": "sparande",
+    "topic": "Sparmål 2027 – 25 000 kr på 12 månader blir 2 084 kr/mån (481 kr/vecka, 69 kr/dag; 2 273 kr/mån från februari)",
+    "post_layout": "stat",
+    "story_layout": null,
+    "theme": "green",
+    "note": "guldgrisen.se kunde inte hämtas med WebFetch (behörighetsförfrågan besvarades inte) – egna beräkningar utan ränta/avkastning, avrundat uppåt; inga regler som kan ändras ingår",
+    "metricool_items": 1
   }
 ]
