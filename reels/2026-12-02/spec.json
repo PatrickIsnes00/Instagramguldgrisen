@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "topic": "Procent eller procentenheter – räntan går från 3 % till 4 %: +1 procentenhet men 33 % dyrare; på 2 mkr blir räntekostnaden 6 667 kr/mån i stället för 5 000 kr (+1 667 kr/mån före ränteavdrag)",
+  "category": "ordlista",
+  "theme": "ink",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "title": "Räntan höjs\n1 procent?",
+      "accent": "Eller 33 %?",
+      "sub": "Procent och procentenheter är inte samma sak"
+    },
+    {
+      "type": "quiz",
+      "dur": 6.3,
+      "question": "Räntan går från 3 % till 4 %. Hur mycket dyrare blir räntan?",
+      "options": ["1 %", "10 %", "33 %"],
+      "answer": 2,
+      "reveal": "+1 procentenhet = 33 % mer i ränta"
+    },
+    {
+      "type": "compare",
+      "dur": 5.6,
+      "title": "Bolån på 2 mkr – ränta per månad",
+      "a": {"label": "3 % ränta", "value": "5 000 kr", "sub": "60 000 kr per år"},
+      "b": {"label": "4 % ränta", "value": "6 667 kr", "sub": "80 000 kr per år"},
+      "verdict": "1 667 kr mer i månaden"
+    },
+    {
+      "type": "myth",
+      "dur": 5.4,
+      "myth": "”Räntan steg bara en halv procent”",
+      "fact": "3 % → 3,5 % är 0,5 procentenheter – men 17 % dyrare"
+    },
+    {
+      "type": "end",
+      "dur": 4.4,
+      "kicker": "Ordlistan",
+      "big": "+33 %",
+      "rows": [["3 % → 4 %", "+1 procentenhet"], ["Räntekostnad", "+1 667 kr/mån"]],
+      "cta": "Fler begrepp förklarade i ordlistan på guldgrisen.se – länk i bio",
+      "note": "Räkneexempel: lån 2 000 000 kr, bara ränta, före ränteavdrag och utan amortering."
+    }
+  ]
+}

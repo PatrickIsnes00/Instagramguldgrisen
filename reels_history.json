@@ -386,5 +386,19 @@
     ],
     "theme": "gold",
     "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (påhittade priser och hållbarhet, ingen ränta, skatt eller avkastning); posts/2026-12-01 fanns inte vid körningen"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "ordlista",
+    "topic": "Procent eller procentenheter – räntan går från 3 % till 4 %: +1 procentenhet men 33 % dyrare; på 2 mkr blir räntekostnaden 6 667 kr/mån i stället för 5 000 kr (+1 667 kr/mån före ränteavdrag)",
+    "scenes": [
+      "hook",
+      "quiz",
+      "compare",
+      "myth",
+      "end"
+    ],
+    "theme": "ink",
+    "note": "guldgrisen.se kunde inte hämtas (behörigheten besvarades inte) – bygger bara på egna beräkningar; inga regler i ämnet (räkneexempel med påhittade räntor, före ränteavdrag)"
   }
 ]
