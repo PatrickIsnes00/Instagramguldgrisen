@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "topic": "Lönen före jul – fördela pengarna på dagarna fram till januarilönen (15 000 kr: 500 kr/dag tar slut efter 16 januari, 394 kr/dag räcker till 25 januari)",
+  "category": "budget",
+  "post": {
+    "layout": "compare",
+    "theme": "gold",
+    "kicker": "Decemberlönen",
+    "title": "Lönen före jul ska räcka till 25 januari",
+    "a": {"label": "Som en vanlig månad", "value": "500 kr/dag", "sub": "Räcker bara till 16 januari"},
+    "b": {"label": "Fördelat på 38 dagar", "value": "394 kr/dag", "sub": "Räcker till lönen 25 januari"},
+    "highlight": "b",
+    "verdict": "Annars saknas 4 000 kr de sista 8 dagarna.",
+    "note": "Räkneexempel: 15 000 kr till mat, nöjen och julklappar. Lön 18 december och 25 januari – kolla ditt eget lönedatum.",
+    "footer": "Gör en januaribudget – hushållsbudgeten"
+  },
+  "story": {
+    "layout": "question",
+    "theme": "ink",
+    "kicker": "Decemberlönen",
+    "question": "Hur många dagar ska din decemberlön räcka?",
+    "sub": "Kommer lönen den 18 december är det 38 dagar till den 25 januari – inte 30.",
+    "cta": "Räkna på din januari – länk i bio",
+    "footer": "Hushållsbudgeten på guldgrisen.se"
+  },
+  "caption": "Lönen kommer före jul – men den ska räcka ända till slutet av januari. 🎄\n\nRäkneexempel: du har 15 000 kr kvar till mat, nöjen och julklappar efter de fasta räkningarna. Lönen kommer den 18 december och nästa den 25 januari. Det är 38 dagar, inte 30. Lever du som en vanlig månad, 500 kr om dagen, tar pengarna slut efter den 16 januari och 4 000 kr saknas de sista 8 dagarna. Fördelat på 38 dagar blir det 394 kr om dagen – och då räcker det hela vägen.\n\nSå gör du:\n1️⃣ Kolla när din decemberlön och januarilön kommer och räkna dagarna emellan.\n2️⃣ Betala de fasta räkningarna för januari direkt när lönen kommer.\n3️⃣ Dela resten med antalet dagar – och sätt en gräns för julklappar innan du handlar.\n4️⃣ Flytta januaripengarna till ett separat konto så att de inte försvinner i julhandeln.\n\n🐷 Gör en januaribudget i hushållsbudgeten på guldgrisen.se (länk i bio).\n\n#decemberlön #budget #julbudget #privatekonomi #ekonomitips #spartips #januari #guldgrisen",
+  "alt_text": "Gul bild från Guldgrisen.se med rubriken Lönen före jul ska räcka till 25 januari. Jämförelse: som en vanlig månad 500 kr per dag, räcker bara till 16 januari. Fördelat på 38 dagar 394 kr per dag, räcker till lönen 25 januari. Annars saknas 4 000 kr de sista 8 dagarna. Räkneexempel: 15 000 kr, lön 18 december och 25 januari."
+}

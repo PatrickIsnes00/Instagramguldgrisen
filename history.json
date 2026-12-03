@@ -135,5 +135,15 @@
     "theme": "green",
     "note": "guldgrisen.se kunde inte hämtas med WebFetch (behörighetsförfrågan besvarades inte) – egna beräkningar utan ränta/avkastning, avrundat uppåt; inga regler som kan ändras ingår",
     "metricool_items": 1
+  },
+  {
+    "date": "2026-12-04",
+    "category": "budget",
+    "topic": "Lönen före jul – fördela pengarna på 38 dagar till januarilönen (15 000 kr: 500 kr/dag tar slut efter 16 januari, 394 kr/dag räcker till 25 januari, 4 000 kr saknas annars)",
+    "post_layout": "compare",
+    "story_layout": "question",
+    "theme": "gold",
+    "note": "guldgrisen.se kunde inte hämtas med WebFetch (behörighetsförfrågan besvarades inte) – egna beräkningar: lön 18 dec och 25 jan (38 dagar), 15 000 kr till rörliga utgifter; inga regler som kan ändras ingår; story-tema ink",
+    "metricool_items": 2
   }
 ]
